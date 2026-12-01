@@ -1,3 +1,7 @@
 {
-  "next_batch": 0
+  "next_batch": 1,
+  "total_symbols": 516,
+  "num_batches": 6,
+  "batch_size": 100,
+  "updated_pkt": "01 Dec 2026, 09:49:50 PM PKT"
 }
