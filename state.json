@@ -1819,27 +1819,27 @@
   },
   "MONUSDT": {
     "state": "bear",
-    "rsi": 27.97,
-    "price": 0.008445,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 25.9,
+    "price": 0.007945,
+    "updated_pkt": "21 Dec 2026, 02:45:23 PM PKT"
   },
   "MOODENGUSDT": {
     "state": "bear",
-    "rsi": 29.7,
-    "price": 0.02447,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 28.0,
+    "price": 0.02335,
+    "updated_pkt": "21 Dec 2026, 02:45:23 PM PKT"
   },
   "MORPHOUSDT": {
     "state": "neutral",
-    "rsi": 46.2,
-    "price": 1.7122,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 44.1,
+    "price": 1.6484,
+    "updated_pkt": "21 Dec 2026, 02:45:23 PM PKT"
   },
   "MOVEUSDT": {
     "state": "bear",
-    "rsi": 21.12,
-    "price": 0.003656,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 19.09,
+    "price": 0.003504,
+    "updated_pkt": "21 Dec 2026, 02:45:23 PM PKT"
   },
   "MOVRUSDT": {
     "state": "bear",
@@ -1849,249 +1849,249 @@
   },
   "MTLUSDT": {
     "state": "bear",
-    "rsi": 30.05,
-    "price": 0.1812,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 25.31,
+    "price": 0.1706,
+    "updated_pkt": "21 Dec 2026, 02:45:23 PM PKT"
   },
   "MUBARAKUSDT": {
-    "state": "neutral",
-    "rsi": 43.92,
-    "price": 0.02834,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "state": "bear",
+    "rsi": 42.33,
+    "price": 0.02716,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "MUSDT": {
     "state": "bear",
-    "rsi": 31.09,
-    "price": 0.5719,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 30.21,
+    "price": 0.5596,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "MYXUSDT": {
     "state": "bear",
-    "rsi": 25.85,
-    "price": 0.028,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 25.06,
+    "price": 0.02625,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "NAORISUSDT": {
     "state": "bear",
-    "rsi": 30.33,
-    "price": 0.01664,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 30.5,
+    "price": 0.01683,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "NEARUSDT": {
     "state": "bear",
-    "rsi": 31.08,
-    "price": 2.375,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 29.61,
+    "price": 2.263,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "NEIROUSDT": {
     "state": "bear",
-    "rsi": 24.2,
-    "price": 3.984e-05,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 22.44,
+    "price": 3.849e-05,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "NEOUSDT": {
     "state": "bear",
-    "rsi": 27.64,
-    "price": 1.388,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 24.65,
+    "price": 1.335,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "NEWTUSDT": {
     "state": "bear",
-    "rsi": 21.11,
-    "price": 0.02755,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 19.93,
+    "price": 0.02657,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "NIGHTUSDT": {
     "state": "neutral",
-    "rsi": 46.43,
-    "price": 0.03835,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 47.81,
+    "price": 0.0394,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "NILUSDT": {
     "state": "bear",
-    "rsi": 33.37,
-    "price": 0.03524,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 32.08,
+    "price": 0.03326,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "NMRUSDT": {
     "state": "neutral",
-    "rsi": 54.34,
-    "price": 9.144,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 51.8,
+    "price": 8.789,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "NOMUSDT": {
     "state": "bear",
-    "rsi": 30.21,
-    "price": 0.000933,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 29.32,
+    "price": 0.000898,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "NOTUSDT": {
-    "state": "neutral",
-    "rsi": 43.28,
-    "price": 0.0002956,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "state": "bear",
+    "rsi": 40.8,
+    "price": 0.0002849,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "NXPCUSDT": {
     "state": "bear",
-    "rsi": 23.75,
-    "price": 0.103,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 19.77,
+    "price": 0.0966,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "OGNUSDT": {
     "state": "bear",
-    "rsi": 39.64,
-    "price": 0.01724,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 36.55,
+    "price": 0.01644,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "OGUSDT": {
     "state": "bear",
-    "rsi": 28.39,
-    "price": 1.57,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 26.38,
+    "price": 1.503,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "ONDOUSDT": {
     "state": "bear",
-    "rsi": 26.36,
-    "price": 0.2184,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 21.58,
+    "price": 0.1815,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "ONEUSDT": {
     "state": "bear",
-    "rsi": 40.27,
-    "price": 0.0008927,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 39.19,
+    "price": 0.0008548,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "ONGUSDT": {
     "state": "bear",
-    "rsi": 35.41,
-    "price": 0.04854,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 34.09,
+    "price": 0.04695,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "ONTUSDT": {
     "state": "bear",
-    "rsi": 29.66,
-    "price": 0.03189,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 28.82,
+    "price": 0.03101,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "ONUSDT": {
     "state": "bear",
-    "rsi": 33.96,
-    "price": 0.06895,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 33.51,
+    "price": 0.06692,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "OPENUSDT": {
     "state": "bear",
-    "rsi": 40.25,
-    "price": 0.08042,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 36.43,
+    "price": 0.0761,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "OPGUSDT": {
     "state": "neutral",
-    "rsi": 56.78,
-    "price": 0.1513,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 56.77,
+    "price": 0.1516,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "OPNUSDT": {
     "state": "bear",
-    "rsi": 21.32,
-    "price": 0.02349,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 20.26,
+    "price": 0.02193,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "OPUSDT": {
     "state": "bear",
-    "rsi": 27.86,
-    "price": 0.06259,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 26.2,
+    "price": 0.06005,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "ORCAUSDT": {
     "state": "bear",
-    "rsi": 29.67,
-    "price": 0.994,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 28.97,
+    "price": 0.976,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "ORDERUSDT": {
     "state": "bear",
-    "rsi": 29.75,
-    "price": 0.01993,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 27.74,
+    "price": 0.0184,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "ORDIUSDT": {
     "state": "bear",
-    "rsi": 27.66,
-    "price": 2.281,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 24.99,
+    "price": 2.208,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "OUSDT": {
-    "state": "neutral",
-    "rsi": 46.52,
-    "price": 0.5195,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "state": "bear",
+    "rsi": 38.07,
+    "price": 0.3836,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PARTIUSDT": {
     "state": "bear",
-    "rsi": 41.63,
-    "price": 0.02963,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 41.53,
+    "price": 0.02927,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PENDLEUSDT": {
     "state": "bear",
-    "rsi": 19.57,
-    "price": 0.9318,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 18.98,
+    "price": 0.9034,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PENGUUSDT": {
     "state": "bear",
-    "rsi": 24.72,
-    "price": 0.003372,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 23.12,
+    "price": 0.003238,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PEOPLEUSDT": {
     "state": "bear",
-    "rsi": 29.32,
-    "price": 0.004301,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 27.21,
+    "price": 0.004142,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PHAROSUSDT": {
-    "state": "neutral",
-    "rsi": 51.31,
-    "price": 0.5951,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "state": "bull",
+    "rsi": 61.43,
+    "price": 0.6771,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PHAUSDT": {
     "state": "bear",
-    "rsi": 32.3,
-    "price": 0.02435,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 36.92,
+    "price": 0.02611,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PIEVERSEUSDT": {
     "state": "bull",
-    "rsi": 62.77,
-    "price": 3.6584,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 65.18,
+    "price": 3.848,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PIPPINUSDT": {
     "state": "bear",
-    "rsi": 31.24,
-    "price": 0.00946,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 30.83,
+    "price": 0.00925,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PIXELUSDT": {
     "state": "bear",
-    "rsi": 20.16,
-    "price": 0.002378,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 18.1,
+    "price": 0.002281,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PLAYUSDT": {
     "state": "bear",
-    "rsi": 20.36,
-    "price": 0.005739,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 19.92,
+    "price": 0.005482,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PLUMEUSDT": {
     "state": "bear",
-    "rsi": 27.41,
-    "price": 0.00842,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 24.37,
+    "price": 0.00774,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PNUTUSDT": {
     "state": "bear",
@@ -2101,327 +2101,327 @@
   },
   "POLUSDT": {
     "state": "bear",
-    "rsi": 21.02,
-    "price": 0.05927,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 20.02,
+    "price": 0.05756,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "POLYXUSDT": {
     "state": "bear",
-    "rsi": 26.6,
-    "price": 0.02233,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 23.25,
+    "price": 0.02125,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PONSUSDT": {
     "state": "bear",
-    "rsi": 24.29,
-    "price": 0.1568,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 22.96,
+    "price": 0.1448,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "POPCATUSDT": {
     "state": "bear",
-    "rsi": 26.64,
-    "price": 0.02466,
-    "updated_pkt": "20 Dec 2026, 10:43:16 AM PKT"
+    "rsi": 24.17,
+    "price": 0.02337,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PORTALUSDT": {
     "state": "bull",
-    "rsi": 57.6,
-    "price": 0.01562,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 58.98,
+    "price": 0.01597,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "POWERUSDT": {
     "state": "bull",
-    "rsi": 57.01,
-    "price": 0.11581,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 61.2,
+    "price": 0.13569,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "POWRUSDT": {
     "state": "bear",
-    "rsi": 39.18,
-    "price": 0.04077,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 35.69,
+    "price": 0.03896,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PRLUSDT": {
     "state": "bear",
-    "rsi": 27.2,
-    "price": 0.05459,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 25.92,
+    "price": 0.05091,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PROMUSDT": {
     "state": "bear",
-    "rsi": 34.6,
-    "price": 3.862,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 32.35,
+    "price": 3.68,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PROVEUSDT": {
     "state": "bear",
-    "rsi": 30.98,
-    "price": 0.1085,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 26.91,
+    "price": 0.1004,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   },
   "PUMPUSDT": {
-    "state": "neutral",
-    "rsi": 43.67,
-    "price": 0.002883,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "state": "bear",
+    "rsi": 41.26,
+    "price": 0.002749,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "PUNDIXUSDT": {
     "state": "bear",
-    "rsi": 28.3,
-    "price": 0.06448,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 27.03,
+    "price": 0.06243,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "PYTHUSDT": {
     "state": "bear",
-    "rsi": 33.64,
-    "price": 0.04436,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 28.75,
+    "price": 0.04171,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "QNTUSDT": {
     "state": "bear",
-    "rsi": 40.01,
-    "price": 123.84,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 38.12,
+    "price": 119.41,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "QTUMUSDT": {
     "state": "bear",
-    "rsi": 22.88,
-    "price": 0.5666,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 19.23,
+    "price": 0.5412,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "QUSDT": {
     "state": "neutral",
-    "rsi": 44.81,
-    "price": 0.02388,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 44.96,
+    "price": 0.02404,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RAREUSDT": {
     "state": "bear",
-    "rsi": 33.5,
-    "price": 0.00911,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 35.32,
+    "price": 0.00933,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RAVEUSDT": {
     "state": "bear",
-    "rsi": 24.27,
-    "price": 0.05779,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 24.13,
+    "price": 0.05693,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RAYSOLUSDT": {
-    "state": "neutral",
-    "rsi": 44.88,
-    "price": 1.2919,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "state": "bear",
+    "rsi": 41.78,
+    "price": 1.2295,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RECALLUSDT": {
     "state": "bear",
-    "rsi": 13.74,
-    "price": 0.01407,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 13.34,
+    "price": 0.01347,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "REDUSDT": {
     "state": "bear",
-    "rsi": 30.12,
-    "price": 0.07826,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 28.15,
+    "price": 0.07492,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RENDERUSDT": {
     "state": "bear",
-    "rsi": 24.98,
-    "price": 1.076,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 21.79,
+    "price": 1.031,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RESOLVUSDT": {
     "state": "bear",
-    "rsi": 40.93,
-    "price": 0.01238,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 30.38,
+    "price": 0.01,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "REUSDT": {
     "state": "bear",
-    "rsi": 14.34,
-    "price": 0.1523,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 13.83,
+    "price": 0.1446,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "REZUSDT": {
     "state": "bear",
-    "rsi": 37.27,
-    "price": 0.002444,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 35.97,
+    "price": 0.002363,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RIFUSDT": {
     "state": "bear",
-    "rsi": 30.3,
-    "price": 0.03754,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 28.55,
+    "price": 0.03552,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RIVERUSDT": {
     "state": "neutral",
-    "rsi": 55.45,
-    "price": 1.2756,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 50.38,
+    "price": 1.1218,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RLCUSDT": {
     "state": "bear",
-    "rsi": 41.93,
-    "price": 0.3,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 40.51,
+    "price": 0.2875,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "ROBOUSDT": {
     "state": "bear",
-    "rsi": 19.31,
-    "price": 0.002363,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 19.15,
+    "price": 0.002322,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RONINUSDT": {
     "state": "bear",
-    "rsi": 21.25,
-    "price": 0.03004,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 19.67,
+    "price": 0.02916,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "ROSEUSDT": {
     "state": "bear",
-    "rsi": 25.56,
-    "price": 0.003614,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 23.06,
+    "price": 0.003418,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RPLUSDT": {
     "state": "bear",
-    "rsi": 31.68,
-    "price": 1.043,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 29.03,
+    "price": 0.969,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RSRUSDT": {
     "state": "bear",
-    "rsi": 28.47,
-    "price": 0.000991,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 26.86,
+    "price": 0.000945,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RUNEUSDT": {
     "state": "bear",
-    "rsi": 38.73,
-    "price": 0.4563,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 37.67,
+    "price": 0.4473,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "RVNUSDT": {
     "state": "bear",
-    "rsi": 11.16,
-    "price": 0.0005746,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 10.26,
+    "price": 0.0005329,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SAFEUSDT": {
     "state": "bear",
-    "rsi": 24.65,
-    "price": 0.056,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 22.96,
+    "price": 0.05242,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SAGAUSDT": {
     "state": "bear",
-    "rsi": 38.32,
-    "price": 0.01273,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 36.83,
+    "price": 0.01224,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SAHARAUSDT": {
     "state": "bear",
-    "rsi": 19.28,
-    "price": 0.003736,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 18.12,
+    "price": 0.00359,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SANDUSDT": {
     "state": "bear",
-    "rsi": 33.61,
-    "price": 0.02974,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 31.15,
+    "price": 0.02833,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SANTOSUSDT": {
     "state": "bear",
-    "rsi": 18.56,
-    "price": 0.2737,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 17.31,
+    "price": 0.2612,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SAPIENUSDT": {
     "state": "bear",
-    "rsi": 41.74,
-    "price": 0.04191,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 42.54,
+    "price": 0.04161,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SCRUSDT": {
     "state": "bear",
-    "rsi": 38.91,
-    "price": 0.01634,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 35.65,
+    "price": 0.01558,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SEIUSDT": {
     "state": "bear",
-    "rsi": 30.94,
-    "price": 0.03102,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 29.33,
+    "price": 0.02994,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SENTUSDT": {
     "state": "bull",
-    "rsi": 70.76,
-    "price": 0.02698,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 60.08,
+    "price": 0.02423,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SFPUSDT": {
     "state": "bear",
-    "rsi": 35.77,
-    "price": 0.1628,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 31.94,
+    "price": 0.1523,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SHELLUSDT": {
-    "state": "bull",
-    "rsi": 57.81,
-    "price": 0.03154,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "state": "neutral",
+    "rsi": 53.92,
+    "price": 0.02916,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SIGNUSDT": {
     "state": "bear",
-    "rsi": 37.53,
-    "price": 0.008019,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 36.83,
+    "price": 0.007937,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SIRENUSDT": {
     "state": "bear",
-    "rsi": 32.81,
-    "price": 0.01012,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 34.46,
+    "price": 0.01181,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SKLUSDT": {
     "state": "bear",
-    "rsi": 22.5,
-    "price": 0.002314,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 20.61,
+    "price": 0.00225,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SKRUSDT": {
     "state": "bear",
-    "rsi": 36.12,
-    "price": 0.00922,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 32.72,
+    "price": 0.008659,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SKYAIUSDT": {
     "state": "bull",
-    "rsi": 67.16,
-    "price": 0.07281,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 61.2,
+    "price": 0.08346,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SKYUSDT": {
     "state": "bear",
-    "rsi": 37.21,
-    "price": 0.04699,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 35.15,
+    "price": 0.0456,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SLPUSDT": {
     "state": "bear",
-    "rsi": 23.24,
-    "price": 0.0003568,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 21.83,
+    "price": 0.0003456,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SLXUSDT": {
     "state": "bear",
-    "rsi": 32.15,
-    "price": 0.02191,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 31.62,
+    "price": 0.02095,
+    "updated_pkt": "21 Dec 2026, 02:45:25 PM PKT"
   },
   "SNXUSDT": {
     "state": "bear",
@@ -3091,8 +3091,8 @@
   },
   "PREDICTUSDT": {
     "state": "bear",
-    "rsi": 9.05,
-    "price": 0.7343,
-    "updated_pkt": "20 Dec 2026, 10:43:17 AM PKT"
+    "rsi": 9.13,
+    "price": 0.7429,
+    "updated_pkt": "21 Dec 2026, 02:45:24 PM PKT"
   }
 }
